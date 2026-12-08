@@ -1,6 +1,5 @@
 ---
 title: Chapter 1. Introduction
-slug: /
 ---
 
 JavaScript originated in web browsers. The first browser was Mosaic, developed by NCSA in 1992, which was the precursor to browsers later developed by Netscape (now Mozilla). In 1995, Brendan Eich created JavaScript at Netscape as a scripting language for web pages. Together, HTML (for content), CSS (for styling), and JavaScript (for behaviour) form the core foundation of modern web front-end development.

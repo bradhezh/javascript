@@ -32,7 +32,7 @@ TypeScript types are structural rather than nominal. For example, if an object t
     </tr>
     <tr>
       <td>Tuple</td>
-      <td>Array with fixed number of elements and fixed types</td>
+      <td>Array with a fixed number of elements and fixed types</td>
       <td>`type Point = [number, number];`</td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@ const printLength = (value: unknown) => {
 };
 ```
 
-Note that in function assignability, the rule for parameters is reversed, meaning that when function type _A_ is assignable to function type _B_, parameter types of _B_ must be assignable to corresponding ones of _A_. This is because functions can actually take more general but not more specific parameter types to satisfy a function type.
+Note that in function assignability, the rule for parameters is reversed, meaning that when function type _A_ is assignable to function type _B_, the parameter types of _B_ must be assignable to the corresponding ones of _A_. This is because functions can actually take more general but not more specific parameter types to satisfy a function type.
 
 ```typescript title="Inversion for Parameters of Function Assignability"
 // Error: Type '(x: "a") => void' is not assignable to type '(x: string) => unknown'. Types of
